@@ -79,8 +79,10 @@ final class DocumentTreeTest extends TestCase
 
         // A publish step owns the mode of what it emits: mkdir() is narrowed by umask,
         // so a directory mode has to survive a restrictive umask to be worth naming.
-        $page    = "{$this->root}/out/nested/index.html";
-        $umask   = umask(mask: 0o077);
+        $page  = "{$this->root}/out/nested/index.html";
+        $umask = umask(
+            mask: 0o077,
+        );
         $written = "{$this->root}/out/nested";
 
         try {
@@ -91,7 +93,9 @@ final class DocumentTreeTest extends TestCase
                 directoryMode: 0o755,
             );
         } finally {
-            umask(mask: $umask);
+            umask(
+                mask: $umask,
+            );
         }
 
         clearstatcache();
@@ -187,8 +191,12 @@ final class DocumentTreeTest extends TestCase
 
         FileWriter::writeTree("{$output}/guide/index.html", content: '<h1>Guide</h1>');
 
-        static::assertSame([], glob(pattern: "{$output}/guide/.wcm*"));
-        static::assertSame([], glob(pattern: "{$output}/.wcm*"));
+        static::assertSame([], glob(
+            pattern: "{$output}/guide/.wcm*",
+        ));
+        static::assertSame([], glob(
+            pattern: "{$output}/.wcm*",
+        ));
     }
 
     protected function setUp(): void
@@ -213,7 +221,9 @@ final class DocumentTreeTest extends TestCase
             return;
         }
 
-        $matches = glob(pattern: "{$directory}/*");
+        $matches = glob(
+            pattern: "{$directory}/*",
+        );
 
         if (is_array($matches)) {
             foreach ($matches as $match) {
