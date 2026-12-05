@@ -117,7 +117,9 @@ final class FileWriterTest extends TestCase
         // A restrictive umask must not silently make a published page unreadable. An
         // explicit mode belongs to the artifact, so umask does not apply to it.
         $file  = $this->path('page.html');
-        $umask = umask(mask: 0o077);
+        $umask = umask(
+            mask: 0o077,
+        );
 
         try {
             FileWriter::write(
@@ -126,7 +128,9 @@ final class FileWriterTest extends TestCase
                 mode    : 0o644,
             );
         } finally {
-            umask(mask: $umask);
+            umask(
+                mask: $umask,
+            );
         }
 
         clearstatcache();
@@ -623,7 +627,9 @@ final class FileWriterTest extends TestCase
      */
     private function leftovers(?string $directory = null): array
     {
-        $matches = glob(pattern: ($directory ?? $this->directory) . '/.wcm*');
+        $matches = glob(
+            pattern: ($directory ?? $this->directory) . '/.wcm*',
+        );
 
         if (false === $matches) {
             return [];
@@ -652,7 +658,9 @@ final class FileWriterTest extends TestCase
             return;
         }
 
-        $matches = glob(pattern: "{$directory}/*");
+        $matches = glob(
+            pattern: "{$directory}/*",
+        );
 
         if (is_array($matches)) {
             foreach ($matches as $match) {
