@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "376ca97b11a5344cc0d31d4c07ed0c69",
+    "content-hash": "e38fc8ddbd180b0a70067016cdb09303",
     "packages": [
         {
             "name": "php-standard-library/async",
@@ -9440,16 +9440,16 @@
         },
         {
             "name": "webware/webware-tools",
-            "version": "1.1.8",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webinertia/webware-tools.git",
-                "reference": "a48a06227d27cf3336d351325d7a5f2245259985"
+                "reference": "ad79e6cba4abe1adc4b5c937efc28f8a21b2f7ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webinertia/webware-tools/zipball/a48a06227d27cf3336d351325d7a5f2245259985",
-                "reference": "a48a06227d27cf3336d351325d7a5f2245259985",
+                "url": "https://api.github.com/repos/webinertia/webware-tools/zipball/ad79e6cba4abe1adc4b5c937efc28f8a21b2f7ff",
+                "reference": "ad79e6cba4abe1adc4b5c937efc28f8a21b2f7ff",
                 "shasum": ""
             },
             "require": {
@@ -9478,10 +9478,10 @@
             ],
             "support": {
                 "issues": "https://github.com/webinertia/webware-tools/issues",
-                "source": "https://github.com/webinertia/webware-tools/tree/1.1.8"
+                "source": "https://github.com/webinertia/webware-tools/tree/2.1.1"
             },
-            "time": "2026-12-06T02:48:26+00:00",
-            "published-time": "2026-12-06T02:48:42+00:00"
+            "time": "2026-12-09T03:12:19+00:00",
+            "published-time": "2026-12-09T03:12:31+00:00"
         }
     ],
     "aliases": [],
